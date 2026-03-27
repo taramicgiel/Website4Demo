@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pawdicure & Spa | Mobile Pet Grooming</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fffaf6;
+      color: #2d2d2d;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #f8b4c8, #ffd6a5);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      background: #2d2d2d;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .how-it-works {
+      background: #fff1e6;
+      border-radius: 24px;
+    }
+
+    .testimonial {
+      font-style: italic;
+      color: #555;
+    }
+
+    .cta {
+      background: #2d2d2d;
+      color: #ffffff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .cta h2 {
+      color: #ffffff;
+    }
+
+    footer {
+      background: #1f1f1f;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐾 Pawdicure & Spa</h1>
+  <p>Luxury mobile grooming and spa care—because your pet deserves to be pampered without the stress.</p>
+  <a href="#book" class="btn">Book a Spa Day</a>
+</header>
+
+<section>
+  <h2>Our Spa Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🐶 Full Grooming</h3>
+      <p>Bath, haircut, nail trim, ear cleaning, and fluff‑perfect finishing touches.</p>
+    </div>
+    <div class="card">
+      <h3>🛁 Relaxing Baths</h3>
+      <p>Hypoallergenic, pet‑safe products for sensitive skin and shiny coats.</p>
+    </div>
+    <div class="card">
+      <h3>💅 Pawdicure</h3>
+      <p>Nail trimming, filing, and paw balm for healthy, happy paws.</p>
+    </div>
+    <div class="card">
+      <h3>✨ Spa Add‑Ons</h3>
+      <p>De‑shedding treatments, blueberry facials, and aromatherapy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1️⃣ Book Online</h3>
+      <p>Choose your service, date, and time in minutes.</p>
+    </div>
+    <div class="card">
+      <h3>2️⃣ We Come to You</h3>
+      <p>Our fully equipped mobile spa arrives at your doorstep.</p>
+    </div>
+    <div class="card">
+      <h3>3️⃣ Stress‑Free Pampering</h3>
+      <p>No cages, no waiting—just one‑on‑one attention.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Why Pet Parents Love Pawdicure</h2>
+  <div class="grid">
+    <div class="card testimonial">
+      “My dog actually gets excited for grooming now. Total game changer!”
+    </div>
+    <div class="card testimonial">
+      “Professional, gentle, and so convenient. Highly recommend!”
+    </div>
+    <div class="card testimonial">
+      “It’s like a luxury spa day for my pup—without leaving home.”
+    </div>
+  </div>
+</section>
+
+<section id="book" class="cta">
+  <h2>Ready to Treat Your Pet?</h2>
+  <p>Book your Pawdicure & Spa appointment today.</p>
+  <br/>
+  <a href="#" class="btn">Schedule Now</a>
+</section>
+
+<footer>
+  © 2026 Pawdicure & Spa · Mobile Pet Grooming · Love in Every Paw 🐾
+</footer>
+
+</body>
+</html>
+``
